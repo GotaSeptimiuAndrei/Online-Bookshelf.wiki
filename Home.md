@@ -1,5 +1,3 @@
-# Welcome to the Page Turners wiki!
-
 ### Github Pull Requests 
 
 Please follow and fill out the template of the PR.   
